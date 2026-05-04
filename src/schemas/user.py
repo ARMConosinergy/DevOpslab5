@@ -1,11 +1,12 @@
-from pydantic import BaseModel
+from pydantic import BaseModel, EmailStr
 
-
-class CreateUser(BaseModel):
-    name: str
-    email: str
 
 class UserInfo(BaseModel):
     id: int
     name: str
-    email:str
+    email: EmailStr
+
+
+class CreateUser(BaseModel):
+    name: str
+    email: EmailStr

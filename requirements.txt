@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pydantic-settings
+pydantic[email]
+pytest
+httpx
